@@ -4,16 +4,6 @@ TVAppInstaller connects an Android phone to an Android TV or TV box over ADB on 
 
 [English](README.md) | [Español](README.es.md)
 
-## Current version
-
-| | |
-|---|---|
-| Version | `1.0` |
-| Version code | `1` |
-| APK | [TVAppInstaller_v1.0-vc1_20261120.010954.apk](app/build/outputs/apk/debug/TVAppInstaller_v1.0-vc1_20261120.010954.apk) |
-
-This is a **debug** build signed with the project's debug key. It is suitable for testing and manual installation, but is not a production release.
-
 ## Features
 
 - Connect to and disconnect from a TV by IP address and ADB port (`5555` by default).
