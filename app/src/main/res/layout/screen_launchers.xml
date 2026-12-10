@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Atrás"
+        android:textColor="@color/colorTextPrimary"
+        android:background="@android:color/transparent" />
+
+    <TextView
+        android:id="@+id/tvLaunchersStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Buscando actividades HOME disponibles..."
+        android:textColor="@color/colorTextPrimary" />
+
+    <Button
+        android:id="@+id/btnRefreshLaunchers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Actualizar launchers"
+        android:textColor="@color/colorTextPrimary"
+        android:background="@android:color/transparent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <RadioGroup
+            android:id="@+id/launcherContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnSetDefaultLauncher"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:text="Establecer como predeterminado"
+        android:textColor="@color/colorTextPrimary"
+        android:background="@android:color/transparent" />
+</LinearLayout>

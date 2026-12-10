@@ -1,0 +1,13 @@
+
+<resources>
+    <color name="colorBackground">#121211</color>
+    <color name="colorSurface">#1C1C1A</color>
+    <color name="colorSurfaceVariant">#272724</color>
+    <color name="colorTextPrimary">#d1cec5</color>
+    <color name="colorTextSecondary">#9E9D96</color>
+    <color name="colorBorder">#33332F</color>
+    <color name="colorPrimary">#60A5FA</color>
+    <color name="colorOnPrimary">#0F172A</color>
+    <color name="colorError">#F87171</color>
+    <color name="colorSuccess">#4ADE80</color>
+</resources>

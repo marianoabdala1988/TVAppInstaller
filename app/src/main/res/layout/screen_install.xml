@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Atrás"
+        android:textColor="@color/colorTextPrimary"
+        android:background="@android:color/transparent" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Selecciona un archivo APK para instalar en la TV."
+        android:textColor="@color/colorTextPrimary" />
+
+    <Button
+        android:id="@+id/btnChooseApk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Elegir APK"
+        android:textColor="@color/colorTextPrimary"
+        android:background="@android:color/transparent" />
+
+    <TextView
+        android:id="@+id/tvSelectedApk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Ningún APK seleccionado"
+        android:textColor="@color/colorTextPrimary" />
+
+    <TextView
+        android:id="@+id/tvInstallStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:textColor="@color/colorTextPrimary" />
+
+    <Button
+        android:id="@+id/btnInstallSelectedApk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:text="Instalar en la TV"
+        android:textColor="@color/colorTextPrimary"
+        android:background="@android:color/transparent" />
+</LinearLayout>

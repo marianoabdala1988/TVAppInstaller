@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary color (dark gray) -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+
+        <!-- Accent color (blue for Material Design) -->
+
+        <!-- Text colors -->
+        <item name="colorOnSurface">@color/colorTextPrimary</item>
+        <item name="colorSurface">@color/colorBackground</item>
+        <item name="android:textColorPrimary">@color/colorTextPrimary</item>
+        <item name="android:textColorSecondary">@color/colorTextSecondary</item>
+        <!-- Background color -->
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <!-- Toolbar elevation -->
+        <item name="elevation">4dp</item>
+    </style>
+</resources>
