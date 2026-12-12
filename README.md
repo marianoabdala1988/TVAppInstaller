@@ -105,6 +105,8 @@ The Java code compiled successfully during development, but ADB commands can var
 
 Thanks to [Anton Tananaev (@tananaev)](https://github.com/tananaev) for [AdbLib](https://github.com/tananaev/adblib), and to [Cameron Gutman (@cgutman)](https://github.com/cgutman), creator of the original project. Thanks as well to the [Android Open Source Project](https://android.googlesource.com/platform/system/core/+/master/adb/protocol.txt) for the ADB protocol documentation, and to everyone who tested the app and shared feedback.
 
+Credits & Licensing (UI): Added the "good-wolverine-51" SVG hamburger menu icon created by Cevorob on Uiverse.io, distributed under the MIT License (copyright held by Cevorob), along with its attribution.
+
 AdbLib is licensed under **BSD 3-Clause**; see its [license](https://github.com/tananaev/adblib/blob/master/LICENSE). TVAppInstaller's own source code does not have a license yet.
 
 For details, see the official Android guides to [Developer Options](https://developer.android.com/studio/debug/dev-options) and [ADB over Wi-Fi](https://developer.android.com/tools/adb#connect-to-a-device-over-wi-fi).
